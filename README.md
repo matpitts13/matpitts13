@@ -23,7 +23,7 @@ I run Ravenburst, and I made Perchlight and Flockton.
 
 ## Flockton: free tools for small online sellers
 
-- **[Flockton](https://flockton.ravenburst.com)**: a family of free, open-source Windows apps for people who sell on TikTok Shop, Etsy and eBay. Everything runs on your own computer. [Repo](https://github.com/matpitts13/flockton)
+- **[Flockton](https://flock-ton.ravenburst.com)**: a family of free, open-source Windows apps for people who sell on TikTok Shop, Etsy and eBay. Everything runs on your own computer. [Repo](https://github.com/matpitts13/flockton)
 - **[Pigeonslip](https://github.com/matpitts13/pigeonslip)**: prints shipping labels at the standard 4 × 6 in USPS size, two to a letter page, trimming the full-page label PDFs marketplaces hand you. [Website](https://pigeonslip.ravenburst.com)
 
 ## What I work with
