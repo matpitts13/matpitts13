@@ -29,6 +29,8 @@ I run Ravenburst, and I made Perchlight and Flockton.
 - **[Wrenslip](https://github.com/matpitts13/wrenslip)**: packing slips from a TikTok Shop, Etsy, eBay or any other order export, one per order with a checklist of every item. Site: [wrenslip.ravenburst.com](https://wrenslip.ravenburst.com).
 - **[Sparrowtag](https://github.com/matpitts13/sparrowtag)**: barcode and SKU labels (Code 128, UPC-A, EAN-13) for products and storage bins, on Avery-size label sheets or a label printer. Site: [sparrowtag.ravenburst.com](https://sparrowtag.ravenburst.com).
 - **[Canarycontents](https://github.com/matpitts13/canarycontents)**: cosmetic ingredient labels with ingredients in the order the FDA requires, net contents in oz and g, and the required business and reaction-report contact lines. Site: [canarycontents.ravenburst.com](https://canarycontents.ravenburst.com).
+- **[Egretwhite](https://github.com/matpitts13/egretwhite)**: batch product-photo cleanup without AI: a pure white backdrop, fixed color and brightness, and the product cropped and centered at marketplace sizes. Site: [egretwhite.ravenburst.com](https://egretwhite.ravenburst.com).
+- **[Tallyjay](https://github.com/matpitts13/tallyjay)**: an offline expense tracker for sellers: bank and card statement import, receipts, IRS Schedule C categories and a tax-time export. Site: [tallyjay.ravenburst.com](https://tallyjay.ravenburst.com).
 
 ## What I work with
 
